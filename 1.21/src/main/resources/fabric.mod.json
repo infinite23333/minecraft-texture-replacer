@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "texturereplacer",
+  "version": "${version}",
+  "name": "材質替換工坊",
+  "description": "以獨立 resourcepacks 材質包替換遊戲材質：單獨替換、批量替換（依類別／排除關鍵字）、已套用管理，支援 PNG 與 Windows 檔案總管。",
+  "authors": [
+    "Texture Replacer Workshop"
+  ],
+  "license": "MIT",
+  "icon": "assets/texturereplacer/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.texturereplacer.client.TextureReplacerClient"
+    ],
+    "modmenu": [
+      "com.texturereplacer.client.ModMenuIntegration"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "minecraft": "1.21.x",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "modmenu": "*"
+  }
+}
